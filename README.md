@@ -61,18 +61,6 @@ gcloud run deploy pwani-cloudrun-app \
  --allow-unauthenticated \
  --port 8080
 
-### 5. Verify the deployment
-
-After deployment, gcloud will print a service URL similar to:
-
-https://pwani-cloudrun-app-xxxxx-uc.a.run.app
-
-Test the endpoints:
-
-curl https://pwani-cloudrun-app-xxxxx-uc.a.run.app/
-curl https://pwani-cloudrun-app-xxxxx-uc.a.run.app/health
-curl https://pwani-cloudrun-app-xxxxx-uc.a.run.app/info
-
 ## Deployment Commands Used (Summary)
 
 gcloud auth login
@@ -85,7 +73,3 @@ gcloud run deploy pwani-cloudrun-app \
  --region us-central1 \
  --allow-unauthenticated \
  --port 8080
-
-## Cloud Run Service URL
-
-> `https://pwani-cloudrun-app-xxxxx-uc.a.run.app`
