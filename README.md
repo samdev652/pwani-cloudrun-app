@@ -88,5 +88,4 @@ gcloud run deploy pwani-cloudrun-app \
 
 ## Cloud Run Service URL
 
-> Replace this with your actual URL after deployment:
 > `https://pwani-cloudrun-app-xxxxx-uc.a.run.app`
