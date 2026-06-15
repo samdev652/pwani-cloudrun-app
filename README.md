@@ -73,3 +73,6 @@ gcloud run deploy pwani-cloudrun-app \
  --region us-central1 \
  --allow-unauthenticated \
  --port 8080
+
+## Live Link
+https://pwani-cloudrun-app-179171557682.us-central1.run.app
